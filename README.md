@@ -75,7 +75,11 @@
 - Exploring security audit case studies.
 - Learning about snapshot voting systems.
 - Exploring cross chain messaging systems.
+
 ## November 2026
 - Researching Web3 developer communities.
 - Studying testing frameworks for Solidity.
 - Exploring distributed consensus theory.
+
+## December 2026
+- Exploring blockchain analytics tools.
